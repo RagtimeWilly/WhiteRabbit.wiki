@@ -12,8 +12,8 @@ The following settings must be added to the app.config for the module to functio
 WhiteRabbit:HostName
 WhiteRabbit:VirtualHost
 WhiteRabbit:Port
-WhiteRabbit:User         // Can be omitted if not required (e.g. when connecting to localhost)
-WhiteRabbit:Password     // Can be omitted if not required (e.g. when connecting to localhost)
+WhiteRabbit:User         // Omit if not required (e.g. when connecting to localhost)
+WhiteRabbit:Password     // Omit if not required (e.g. when connecting to localhost)
 ```
 
 ## Register the module
