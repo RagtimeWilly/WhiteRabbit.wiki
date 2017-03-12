@@ -21,7 +21,7 @@ Once this consumer has been instantiated you just need to call `Start()` to star
 
 The consumer will continue to consume messages until you explicitly call `Dispose()`. Even if the server shutdowns it will continually try to re-connect until it can successfully establish another connection.
 
-An implementation `IMessageHandler` designed to work with a dispatcher is provided as part of the library. You can find more information about its use [here](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Internally-dispatching-messages)
+An `IMessageHandler` implementation designed to work with a dispatcher is provided as part of the library. You can find more information about its use [here](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Internally-dispatching-messages)
 
 ### Consumer Base
 
@@ -31,5 +31,5 @@ It will:
 
 * Manage connection to rabbit server via an `IModelFactory`
 * Handle re-connections if disconnected from server
-* Allow you to bypass using the `IMessageHandler` if desired
+* Allow you to bypass using an `IMessageHandler` if desired
 
