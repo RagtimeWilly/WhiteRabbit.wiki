@@ -15,5 +15,6 @@ Please see documentation for more information.
 * Publishing
 * Serialization
 * Autofac integration
+* Creating a lifetime scope per message
 * Internally dispatching messages
 * Chaining or decorating command handlers
