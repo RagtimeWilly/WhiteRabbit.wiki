@@ -18,7 +18,7 @@ But overloads are available for any possible configuration required.
 
 ## Topology Bootstrapper
 
-It is suggested that you use an IoC container to register all required exchange and queue configurations. Then at start up resolve an instance of the [TopologyBootstrapper](https://github.com/RagtimeWilly/WhiteRabbit/blob/master/src/WhiteRabbit/Config/TopologyBootstrapper.cs) and call `Init()`. 
+It is recommended that you use an IoC container to register all required exchange and queue configurations. Then at start up resolve an instance of the [TopologyBootstrapper](https://github.com/RagtimeWilly/WhiteRabbit/blob/master/src/WhiteRabbit/Config/TopologyBootstrapper.cs) and call `Init()`. 
 
 This will ensure all necessary rabbit elements are in place when the application starts.
 
