@@ -8,7 +8,7 @@ White Rabbit provides the functionality to easily decorate message handlers by c
 
 To create a message handler chain each handler in the chain must implement the `IMessageHandler` interface. Also, every handler (aside from the final one) must take an `IMessageHandler` as an argument (so it can pass the message along to the next handler). 
 
-For example, a performance logging handler:
+For example, a performance logging handler might look something like this:
 
 ```
 internal class PerformanceLoggingHandler : IMessageHandler
