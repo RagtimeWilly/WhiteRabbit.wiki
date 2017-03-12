@@ -11,6 +11,7 @@ Please see documentation for more information.
 ## Documentation
 
 * [Getting started](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Getting-started)
+* [Configuration](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Configuration)
 * [Consuming](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Consuming)
 * [Publishing](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Publishing)
 * [Serialization](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Serialization)
