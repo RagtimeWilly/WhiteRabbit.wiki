@@ -10,11 +10,11 @@ Please see documentation for more information.
 
 ## Documentation
 
-* Getting started
-* Consuming
-* Publishing
-* Serialization
-* Autofac integration
-* Creating a lifetime scope per message
-* Internally dispatching messages
-* Chaining or decorating command handlers
+* [Getting started](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Getting-started)
+* [Consuming](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Consuming)
+* [Publishing](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Publishing)
+* [Serialization](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Serialization)
+* [Autofac integration](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Autofac-integration)
+* [Internally dispatching messages](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Internally-dispatching-messages)
+* [Creating a context per message](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Creating-a-context-per-message)
+* [Chaining command handlers](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Chaining-command-handlers)
