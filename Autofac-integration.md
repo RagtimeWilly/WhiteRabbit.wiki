@@ -22,9 +22,9 @@ WhiteRabbit:Password     // Omit if not required (e.g. when connecting to localh
 
 The following configuration properties are available on the module:
 
-* `RegisterDefaultSerializerFactory` (defaults to `true`): See [Serialization](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Serialization) for more information.
-* `RegisterMessageContextPerLifetimeScope` (defaults to `true`): See [Creating a context per message](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Creating-a-context-per-message) for more information.
-* `RegisterMessageContextPerLifetimeScope` (defaults to `false`): See [Chaining message handlers](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Chaining-message-handlers) for more information.
+* `RegisterDefaultSerializerFactory` (defaults to `true`): See [serialization](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Serialization) for more information.
+* `RegisterMessageContextPerLifetimeScope` (defaults to `true`): See [creating a context per message](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Creating-a-context-per-message) for more information.
+* `RegisterMessageContextPerLifetimeScope` (defaults to `false`): See [chaining message handlers](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Chaining-message-handlers) for more information.
 
 ## Additional methods
 
@@ -42,7 +42,7 @@ builder
     .RegisterSerializersFrom(new [] { "WhiteRabbit.Json" });
 ```
 
-### Setup a message handler chain (See [Chaining message handlers](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Chaining-message-handlers) for more information).
+### Setup a message handler chain (See [chaining message handlers](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Chaining-message-handlers) for more information).
 
 ```
 _builder
@@ -52,7 +52,7 @@ _builder
     .Then<MessageHandlerC>();
 ```
 
-### Setup a scoped message handler chain (See [Chaining message handlers](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Chaining-message-handlers) for more information).
+### Setup a scoped message handler chain (See [chaining message handlers](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Chaining-message-handlers) for more information).
 
 ```
 _builder
