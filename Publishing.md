@@ -43,5 +43,5 @@ There is also a [publisher base class](https://github.com/RagtimeWilly/WhiteRabb
 It will:
 
 * Handle serialization
-* Added basic properties to message (configurable via constructor)
-* Publishing message to the rabbit server
+* Add basic properties to message (configurable via constructor)
+* Publish message to the rabbit server
