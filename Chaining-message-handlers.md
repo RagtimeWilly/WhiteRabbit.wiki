@@ -6,7 +6,7 @@ White Rabbit provides the functionality to easily decorate message handlers by c
 
 ## Creating a message handler chain
 
-To utilize the handler chaining functionality your consumer class must use an IMessageHandler to process messages (e.g, the WhiteRabbitConsumer available in the library).
+To utilize the scoped message handler your consumer class must use an `IMessageHandler` to process messages (e.g, the [WhiteRabbitConsumer](https://github.com/RagtimeWilly/WhiteRabbit/blob/master/src/WhiteRabbit/Consuming/WhiteRabbitConsumer.cs) available in the library).
 
 To create a message handler chain each handler in the chain must implement the `IMessageHandler` interface. Also, every handler (aside from the final one) must take an `IMessageHandler` as an argument (so it can pass the message along to the next handler). 
 
