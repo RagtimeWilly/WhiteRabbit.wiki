@@ -10,7 +10,7 @@ This provides classes for configuring the applications Rabbit topology as well a
 
 ### Serialization
 
-There are also a number of serialization packages available:
+There are a number of serialization packages available:
 
 `PM> Install-Package WhiteRabbit.Json`
 `PM> Install-Package WhiteRabbit.Protobuf`
@@ -19,6 +19,6 @@ See [serialization documentation](https://github.com/RagtimeWilly/WhiteRabbit/wi
 
 ### IoC
 
-There is also an Autofac package available which greatly simplifies dependency injection and provides support for setting up a scoped context per message and chaining message handlers:
+There is an Autofac package available which greatly simplifies dependency injection and provides support for setting up a scoped context per message and chaining message handlers:
 
 `PM> Install-Package WhiteRabbit.Autofac`
