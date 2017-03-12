@@ -1,0 +1,18 @@
+## Installing from NuGet
+
+The core package is WhiteRabbit.
+
+`PM> Install-Package WhiteRabbit`
+
+This provides classes for configuring the applications Rabbit topology as well as consuming and publishing to RabbitMQ.
+
+There are also a number of serialization packages available:
+
+`PM> Install-Package WhiteRabbit.Json`
+`PM> Install-Package WhiteRabbit.Protobuf`
+
+See [serialization documentation](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Serialization) for more information.
+
+There is also an Autofac package available which greatly simplifies dependency injection and provides support for setting up a scoped context per message and chaining message handlers:
+
+`PM> Install-Package WhiteRabbit.Autofac`
