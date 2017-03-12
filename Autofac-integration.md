@@ -22,9 +22,9 @@ WhiteRabbit:Password     // Omit if not required (e.g. when connecting to localh
 
 The following configuration properties are available on the module:
 
-* `RegisterDefaultSerializerFactory` (defaults to `true`): See [serialization](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Serialization) for more information.
-* `RegisterMessageContextPerLifetimeScope` (defaults to `true`): See [creating a context per message](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Creating-a-context-per-message) for more information.
-* `RegisterMessageContextPerLifetimeScope` (defaults to `false`): See [chaining message handlers](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Chaining-message-handlers) for more information.
+* _**RegisterDefaultSerializerFactory**_ (defaults to true): See [serialization](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Serialization) for more information.
+* _**RegisterMessageContextPerLifetimeScope**_ (defaults to true): See [creating a context per message](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Creating-a-context-per-message) for more information.
+* _**RegisterMessageContextPerLifetimeScope**_ (defaults to false): See [chaining message handlers](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Chaining-message-handlers) for more information.
 
 ## Additional methods
 
