@@ -27,14 +27,18 @@ This will ensure all necessary rabbit elements are in place when the application
 ```
 private static void RegisterTopologyConfiguration(ContainerBuilder builder)
 {
-    var evtsExchange = new ExchangeConfig(EventsExchangeName, "fanout");
+    var exchange = new ExchangeConfig("someExchange", "fanout");
 
     builder
-        .Register(c => evtsExchange)
+        .Register(c => exchange)
         .As<ExchangeConfig>();
 
      builder
-        .Register(c => new QueueConfig(CommandsQueueName))
+        .Register(c => new QueueConfig("queueA"))
+        .As<QueueConfig>();
+
+     builder
+        .Register(c => new QueueConfig("queueB"))
         .As<QueueConfig>();
 
      builder
