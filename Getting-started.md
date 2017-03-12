@@ -13,6 +13,7 @@ This provides classes for configuring the applications Rabbit topology as well a
 There are a number of serialization packages available:
 
 `PM> Install-Package WhiteRabbit.Json`
+
 `PM> Install-Package WhiteRabbit.Protobuf`
 
 See [serialization documentation](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Serialization) for more information.
