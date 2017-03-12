@@ -6,7 +6,7 @@ The core package is WhiteRabbit.
 
 `PM> Install-Package WhiteRabbit`
 
-This provides classes for configuring the applications Rabbit topology as well as consuming and publishing to RabbitMQ.
+This provides classes for configuring the application's Rabbit topology as well as consuming and publishing to RabbitMQ.
 
 ### Serialization
 
