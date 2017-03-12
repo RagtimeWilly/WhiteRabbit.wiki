@@ -20,6 +20,6 @@ See [serialization documentation](https://github.com/RagtimeWilly/WhiteRabbit/wi
 
 ### IoC
 
-There is an Autofac package available which greatly simplifies dependency injection and provides support for setting up a scoped context per message and chaining message handlers:
+There is an Autofac package available which greatly simplifies dependency injection and provides support for [setting up a scoped context per message](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Creating-a-context-per-message) and [chaining message handlers](https://github.com/RagtimeWilly/WhiteRabbit/wiki/Chaining-message-handlers):
 
 `PM> Install-Package WhiteRabbit.Autofac`
