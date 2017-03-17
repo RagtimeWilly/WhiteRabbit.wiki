@@ -22,15 +22,15 @@ internal class PerformanceLoggingHandler : IMessageHandler
         _innerHandler = innerHandler;
     }
 
-    public void Handle(BasicDeliverEventArgs args)
+    public void Handle<T>(T msg)
     {
         var timer = Stopwatch.StartNew();
 
-        _innerHandler.Handle(args);
+        _innerHandler.Handle(msg);
 
         timer.Stop();
 
-        Console.WriteLine($"Finished handling {args.BasicProperties.Type} in {timer.Elapsed}");
+        Console.WriteLine($"Finished handling {typeof(T).Name} in {timer.Elapsed}");
     }
 }
 ```
